@@ -1,8 +1,10 @@
 :root {
-  --main: #1d4e89;
-  --accent: #ffd166;
-  --bg: #f4f7fb;
-  --text: #1f2933;
+  --main: #26332D;
+  --accent: #718477;
+  --bg: #F8F9F7;
+  --text: #526057;
+  --card: #FFFFFF;
+  --border: #E8ECE7;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -16,40 +18,57 @@ body {
 
 header {
   background: var(--main);
-  color: #fff;
+  color: #FFFFFF;
   text-align: center;
   padding: 2rem 1rem;
 }
 
 nav { background: #12355b; }
 
+nav {
+  background: #FFFFFF;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
 nav ul {
   display: flex;
   justify-content: center;
-  flex-wrap: wrap;
+  align-items: center;
+  flex-wrap: nowrap;
   list-style: none;
+  gap: 10px;
 }
 
 nav a {
   display: block;
-  color: #fff;
+  color: var(--main);
   text-decoration: none;
-  padding: 0.8rem 1.5rem;
+  padding: 1rem 1.2rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: 0.2s ease;
 }
 
-nav a:hover, nav a:focus, nav a[aria-current="page"] {
+nav a:hover,
+nav a:focus,
+nav a[aria-current="page"] {
   background: var(--accent);
-  color: #12355b;
+  color: #FFFFFF;
+  border-radius: 6px;
 }
 
 main { max-width: 800px; margin: 0 auto; padding: 1rem; }
 
 section {
-  background: #fff;
-  border-radius: 8px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
   padding: 1.5rem;
   margin-bottom: 1rem;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 6px rgba(38, 51, 45, 0.05);
 }
 
 h2 { color: var(--main); margin-bottom: 0.5rem; }
@@ -69,14 +88,20 @@ main a[href="content.html"] {
   text-decoration: none;
 }
 
-table { width: 100%; border-collapse: collapse; }
-caption { text-align: left; margin-bottom: 0.5rem; }
-th, td { border: 1px solid #cbd5e1; padding: 0.6rem; text-align: left; }
-th { background: var(--main); color: #fff; }
+th {
+  background: var(--main);
+  color: #FFFFFF;
+}
+
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.6rem;
+  text-align: left;
+}
 
 footer {
-  background: #12355b;
-  color: #fff;
+  background: var(--main);
+  color: #FFFFFF;
   text-align: center;
   padding: 1rem;
   font-size: 0.9rem;
