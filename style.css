@@ -24,7 +24,7 @@ body {
 .site-header {
   background: var(--main);
   color: #FFFFFF;
-  text-align: center;
+  text-align: left;
   padding: 2rem 1rem 0;
 }
 
@@ -52,8 +52,8 @@ body {
 
 .site-nav ul {
   display: flex;
-  justify-content: center;
-  align-items: center;
+  justify-content: right;
+  align-items: right;
   flex-wrap: wrap;
   gap: 0.5rem;
   list-style: none;
