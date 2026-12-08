@@ -22,18 +22,14 @@ body {
 
 /* HEADER */
 .site-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 2rem;
   background: var(--main);
   color: #FFFFFF;
-  padding: 1.25rem 2rem;
+  text-align: left;
+  padding: 2rem 1rem 0;
 }
 
 .header-content {
-  flex: 1;
-  min-width: 0;
+  padding-bottom: 1.5rem;
 }
 
 .header-content h1 {
@@ -49,15 +45,15 @@ body {
   margin: 0;
 }
 
-/* NAVIGATION */
+
 .site-nav {
-  flex-shrink: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .site-nav ul {
   display: flex;
-  justify-content: flex-end;
-  align-items: center;
+  justify-content: right;
+  align-items: right;
   flex-wrap: wrap;
   gap: 0.5rem;
   list-style: none;
@@ -69,8 +65,8 @@ body {
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 500;
-  padding: 0.75rem 1rem;
-  border-radius: 8px;
+  padding: 0.85rem 1.25rem;
+  border-radius: 8px 8px 0 0;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -191,12 +187,9 @@ footer p:last-child {
 }
 
 /* SMALL SCREENS */
-@media (max-width: 700px) {
+@media (max-width: 600px) {
   .site-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
-    padding: 1.25rem;
+    padding-top: 1.5rem;
   }
 
   .header-content h1 {
@@ -204,12 +197,11 @@ footer p:last-child {
   }
 
   .site-nav ul {
-    justify-content: flex-start;
     gap: 0.15rem;
   }
 
   .site-nav a {
-    padding: 0.65rem 0.8rem;
+    padding: 0.75rem 0.9rem;
     font-size: 0.85rem;
   }
 
@@ -231,7 +223,7 @@ footer p:last-child {
 
 @media (max-width: 360px) {
   .site-nav a {
-    padding: 0.6rem 0.65rem;
+    padding: 0.65rem 0.65rem;
     font-size: 0.8rem;
   }
 }
