@@ -52,12 +52,31 @@ body {
 }
 
 .header-content h1 {
-   font-family: 'Cormorant Garamond', serif;
+  font-family: 'Cormorant Garamond', serif;
   font-weight: 700;
   font-size: 36px;
   letter-spacing: -0.04em;
   margin-bottom: 0.25rem;
 }
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.header-content h1 {
+  margin: 0;
+}
+
+.subtitle {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 13px;
+  margin: 0;
+  color: #E8ECE7;
+  letter-spacing: 0.5px;
+}
+
 
 .title-highlight {
   color: #63b172;
