@@ -47,6 +47,24 @@ body {
   object-fit: contain;
 }
 
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.header-content .brand-text h1 {
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 13px;
+  line-height: 1.3;
+  color: #E8ECE7;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
 .header-content h1 {
   margin: 0;
 }
