@@ -26,7 +26,13 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 2rem;
-  background: var(--main);
+  background-color: var(--main);
+  background-image:
+  linear-gradient(rgba(38, 51, 45, 0.75), rgba(38, 51, 45, 0.75)),
+  url("images/CyberGod.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   color: #FFFFFF;
   padding: 1.25rem 2rem;
 }
@@ -88,7 +94,7 @@ body {
 }
 
 .subtitle {
-  font-family: 'Quicksand', sans-serif;
+  font-family: 'Cormorant Garamond', serif;
   font-size: 13px;
   margin: 0;
   color: #E8ECE7;
@@ -226,10 +232,18 @@ th {
 
 /* FOOTER */
 footer {
-  background: var(--main);
+  background-color: var(--main);
+  background-image:
+  linear-gradient(rgba(38, 51, 45, 0.85), rgba(38, 51, 45, 0.85)),
+  url("images/CyberGod.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
   color: #FFFFFF;
+  padding: 2rem;
+
   text-align: center;
-  padding: 1.25rem 1rem;
   font-size: 0.85rem;
 }
 
