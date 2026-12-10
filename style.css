@@ -466,6 +466,8 @@ footer p:last-child {
 }
 
 
+
+
 /* IMAGE AND TEXT FEATURE SECTIONS */
 .image-section {
   display: grid;
@@ -496,6 +498,10 @@ footer p:last-child {
   border: 1px solid var(--border);
   border-radius: 16px;
   box-shadow: 0 10px 24px rgba(38, 51, 45, 0.12);
+}
+
+.section-visual img + img {
+  margin-top: 0.9rem;
 }
 
 .section-visual figcaption {
